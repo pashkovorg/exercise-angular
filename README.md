@@ -47,7 +47,7 @@ Each sub-account has: `id`, `displayName`, `region`, `state`, `parentGlobalAccou
 
 ## Tasks
 
-### Part 1 — Build
+### Build
 
 In `client/src/app/app.component.*`:
 
