@@ -1,0 +1,11 @@
+<main class="page">
+  <h1>Sub-Account Overview</h1>
+  <p class="hint">
+    TODO: render <code>items</code> as a table, add a state filter, and show
+    loading/error states.
+  </p>
+
+  <p *ngIf="loading">Loading…</p>
+  <p *ngIf="error" class="error">Error: {{ error }}</p>
+  <pre *ngIf="!loading && !error" class="debug">{{ items | json }}</pre>
+</main>
